@@ -42,7 +42,7 @@ Mock mode runs the whole interface on a **synthetic** dataset in your browser. T
 aren't real, and a banner says so. You need [Node.js](https://nodejs.org/) 22 or later.
 
 ```bash
-git clone https://github.com/IsharDhaul/GlintOfficialv0.1.0.git glint
+git clone https://github.com/IsharDhaul/glintv0.1.0.git glint
 cd glint/web
 npm ci
 NEXT_PUBLIC_GLINT_MOCK=1 npm run dev
