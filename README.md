@@ -217,5 +217,3 @@ Press `?` in the app for the same list.
 
 ---
 
-*Glint is an educational tool. It is not investment advice, and nothing in it is a
-recommendation to buy or sell a security.*
