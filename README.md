@@ -8,7 +8,6 @@ filter removes (the *sieve*), ranks the survivors, and lists the *near misses*: 
 failed one filter, and by how much. Glint computes every ratio itself from SEC XBRL filings, and
 each one comes with its formula, inputs, period and unit.
 
-*Educational tool. Not investment advice.*
 
 <!-- Screenshot: the screener with a preset applied (sieve, results table, near misses).
      Save as docs/images/screener.png, then replace this comment with:
