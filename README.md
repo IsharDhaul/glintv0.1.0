@@ -9,9 +9,7 @@ failed one filter, and by how much. Glint computes every ratio itself from SEC X
 each one comes with its formula, inputs, period and unit.
 
 
-<!-- Screenshot: the screener with a preset applied (sieve, results table, near misses).
-     Save as docs/images/screener.png, then replace this comment with:
-     ![The screener: filters on the left, the sieve and results on the right](docs/images/screener.png) -->
+![The screener running the Quality compounders preset: filters on the left; the sieve, results and near misses on the right (synthetic data)](docs/images/screener.png)
 
 ## Why it exists
 
